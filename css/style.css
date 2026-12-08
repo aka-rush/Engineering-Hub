@@ -29,21 +29,56 @@ nav a {
     margin-left: 18px;
 }
 
+
 .hero {
+    min-height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     text-align: center;
-    padding: 100px 20px;
+    padding: 80px 20px;
     background: #172d50;
     color: white;
 }
 
+.hero-content {
+    max-width: 750px;
+    margin: auto;
+}
+
 .hero h2 {
-    font-size: 40px;
-    margin-bottom: 15px;
+    font-size: 42px;
+    margin-bottom: 20px;
 }
 
 .hero p {
-    max-width: 650px;
-    margin: 0 auto 25px;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+    color: #e1eaf5;
+}
+
+.welcome-button {
+    display: inline-block;
+    padding: 14px 34px;
+    background: #28a5d8;
+    color: white;
+    border: 1px solid #55b9e4;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.welcome-button:hover {
+    background: #1687b8;
+    transform: translateY(-3px);
+}
+
+.welcome-button:active {
+    transform: translateY(0);
 }
 
 .button {
